@@ -59,15 +59,16 @@ def convert_csv_to_tsv(
     for row in reader:
         type_relation = row["type_relation"]
         source_term = row["source_term"]
+        codemeta_term = row["codemeta_term"]
 
         if type_relation == "exact_match":
             predicate_id = "skos:exactMatch"
         elif type_relation == "part_of":
             predicate_id = "skos:closeMatch"
         elif type_relation == "more_specific_than":
-            predicate_id = "skos:narrower"
+            predicate_id = "skos:broadMatch"
         elif type_relation == "more_generic_than":
-            predicate_id = "skos:broader"
+            predicate_id = "skos:narrowMatch"
         elif type_relation == "close_match":
             predicate_id = "skos:closeMatch"
         else:
@@ -81,8 +82,8 @@ def convert_csv_to_tsv(
             "subject:" + source_term,
             source_term,
             predicate_id,
-            get_prefix(source_term, context_data) + ":" + source_term,
-            source_term,
+            get_prefix(codemeta_term, context_data) + ":" + codemeta_term,
+            codemeta_term,
             "SSSOM:HumanCurated",
             1,
         ]
