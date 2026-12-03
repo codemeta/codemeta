@@ -43,7 +43,7 @@ isAccessibleForFree,
 isPartOf,part
 hasPart,
 maintainer,
-encodingFormat,typeOfResource
+encodingFormat,physicalDescription/internetMediaType
 archivedAt,
 description,abstract
 identifier,identifier

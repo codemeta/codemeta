@@ -68,7 +68,7 @@ reviewBody,
 endDate,
 roleName,
 startDate,
-maintainer,package.authors
+maintainer,
 continuousIntegration,
 buildInstructions,
 developmentStatus,
