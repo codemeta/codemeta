@@ -91,6 +91,7 @@
       "hasSourceCode": { "@id": "codemeta:hasSourceCode", "@type": "@id"},
       "issueTracker": { "@id":"codemeta:issueTracker", "@type": "@id" },
       "isSourceCodeOf": { "@id": "codemeta:isSourceCodeOf", "@type": "@id"},
+      "licenseExpression": { "@id": "codemeta:licenseExpression"},
       "readme": { "@id":"codemeta:readme", "@type": "@id" },
       "referencePublication": { "@id": "codemeta:referencePublication", "@type": "@id"},
       "relatedSoftware": { "@id": "codemeta:relatedSoftware", "@type": "@id"}
