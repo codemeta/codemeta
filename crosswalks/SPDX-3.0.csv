@@ -1,0 +1,85 @@
+Property,SPDX 3.0
+codeRepository,/Core/ExternalRefType/vcs / /Software/sourceInfo
+programmingLanguage,
+review,/Core/Annotation
+runtimePlatform,
+targetProduct,
+applicationCategory,/Software/primaryPurpose
+applicationSubCategory,
+downloadUrl,/Software/downloadLocation
+fileSize,
+installUrl,/Software/downloadLocation
+memoryRequirements,
+operatingSystem,
+permissions,
+processorRequirements,
+releaseNotes,/Core/ExternalRefType/releaseNotes
+softwareHelp,/Core/ExternalRefType/support
+softwareRequirements,/Core/RelationshipType/dependsOn
+softwareVersion,/Software/packageVersion
+storageRequirements,
+supportingData,/Core/RelationshipType/hasDataFile
+featureList,
+author,/Core/originatedBy
+citation,
+contributor,/Software/attributionText
+copyrightHolder,/Software/copyrightText
+copyrightYear,/Software/copyrightText
+creditText,/Software/attributionText
+dateCreated,/Core/builtTime
+dateModified,
+datePublished,/Core/releaseTime
+editor,/Core/originatedBy
+funder,
+funding,/Core/ExternalRefType/funding
+keywords,
+license,/Core/RelationshipType/hasDeclaredLicense / /Core/RelationshipType/hasConcludedLicense
+producer,/Core/originatedBy
+provider,/Core/suppliedBy
+publisher,/Core/suppliedBy
+sponsor,
+version,/Software/packageVersion
+isAccessibleForFree,
+isPartOf,/Core/RelationshipType/contains (reverse direction)
+hasPart,/Core/RelationshipType/contains
+maintainer,/Core/suppliedBy
+encodingFormat,/Core/contentType
+archivedAt,
+description,/Core/summary / /Core/description
+identifier,/Core/externalIdentifier / /Software/packageUrl
+name,/Core/name
+sameAs,
+url,/Software/homePage
+relatedLink,/Core/externalRef
+alternateName,
+givenName,/Core/name in /Core/Person
+familyName,/Core/name in /Core/Person
+email,/Core/externalIdentifier in /Core/Person
+affiliation,
+identifier,/Core/externalIdentifier in /Core/Person
+name,/Core/name in /Core/Agent
+address,
+contactPoint,
+contactType,
+name,
+email,
+reviewAspect,
+reviewBody,/Core/statement in /Core/Annotation
+endDate,/Core/endTime
+roleName,
+startDate,/Core/startTime
+maintainer,/Core/suppliedBy
+continuousIntegration,/Core/ExternalRefType/buildSystem
+buildInstructions,/Core/RelationshipType/hasDocumentation / /Core/ExternalRefType/documentation
+developmentStatus,/Core/supportLevel
+embargoEndDate,
+funding,/Core/ExternalRefType/funding
+issueTracker,/Core/ExternalRefType/issueTracker
+referencePublication,/Core/RelationshipType/hasDocumentation
+readme,/Core/RelationshipType/hasDocumentation / /Core/ExternalRefType/documentation
+hasSourceCode,/Core/ExternalRefType/vcs / /Core/ExternalRefType/sourceArtifact / /Software/sourceInfo
+isSourceCodeOf,/Core/RelationshipType/generates
+citeWith,
+citeAsID,
+documentation,/Core/RelationshipType/hasDocumentation / /Core/ExternalRefType/documentation
+relatedSoftware,
