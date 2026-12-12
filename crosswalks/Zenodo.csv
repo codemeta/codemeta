@@ -16,7 +16,7 @@ processorRequirements,
 releaseNotes,
 softwareHelp,
 softwareRequirements,
-softwareVersion,
+softwareVersion,version
 storageRequirements,
 supportingData,
 author,creators
@@ -61,7 +61,7 @@ endDate,
 roleName,
 startDate,
 softwareSuggestions,
-maintainer,
+maintainer,contributors.ContactPerson
 continuousIntegration,
 buildInstructions,
 developmentStatus,
@@ -69,6 +69,6 @@ embargoEndDate,
 funding,grants
 issueTracker,related_identifiers.isSupplementedBy
 referencePublication,
-readme,
+readme,related_identifiers.isDocumentedBy
 hasSourceCode,
 isSourceCodeOf,
